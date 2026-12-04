@@ -1,10 +1,10 @@
-cask "mimicry@7.23.69" do
-  version "7.23.69"
-  sha256 "d99dab2f864693e5e116c3dceb7ac6fbe87f69df8009987bd439a78697c60c5d"
+cask "mimicry@7.23.79" do
+  version "7.23.79"
+  sha256 "8a80477367d75f56bad4bdf6c84f1bc0f89f5ca210e60787a135e97603145bc9"
 
-  url "https://github.com/kusumotoa/mimicry-releases/releases/download/v7.23.69/Mimicry_7.23.69_aarch64.dmg"
+  url "https://github.com/kusumotoa/mimicry-releases/releases/download/v7.23.79/Mimicry_7.23.79_aarch64.dmg"
   name "Mimicry"
-  desc "HTTP/HTTPS proxy & mock tool for iOS/Android development (pinned to v7.23.69)"
+  desc "HTTP/HTTPS proxy & mock tool for iOS/Android development (pinned to v7.23.79)"
   homepage "https://github.com/kusumotoa/Mimicry"
 
   conflicts_with cask: "mimicry"
