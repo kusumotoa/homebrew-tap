@@ -1,6 +1,6 @@
 cask "mimicry" do
-  version "7.23.103"
-  sha256 "bca2a261e3678ff0f183b0998bddedc0c74d07fe228b468434d616173b9cc660"
+  version "7.23.104"
+  sha256 "dabe0281cf2be54fb974d0781ab138d99eee9af0301ddee36cbd8a2ad1c1ae88"
 
   url "https://github.com/kusumotoa/mimicry-releases/releases/download/v#{version}/Mimicry_#{version}_aarch64.dmg"
   name "Mimicry"
