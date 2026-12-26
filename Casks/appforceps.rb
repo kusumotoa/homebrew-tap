@@ -1,6 +1,6 @@
 cask "appforceps" do
-  version "2.3.11"
-  sha256 "8e51d31e18a78fdbac9044f7a75fdd825a19e78fd8eb3bb1a8c8c152d5192be0"
+  version "2.3.12"
+  sha256 "470f3001b27a0be13e8201e3eb3ba3aca60a2202ff614c3f06fad369964d1813"
 
   url "https://github.com/kusumotoa/AppForceps-releases/releases/download/v#{version}/AppForceps_#{version}_aarch64.dmg"
   name "AppForceps"
