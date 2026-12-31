@@ -1,6 +1,6 @@
 cask "launchd-manager" do
-  version "0.18.3"
-  sha256 "d7389ff8c8964255c708b936f5df31cf56d6c26795e877a27cee56d92171da89"
+  version "0.18.4"
+  sha256 "9708ad2e3091116b5e8965c8ae3d7d2e699a79d61f21d893b3b2293ac305fd9a"
 
   url "https://github.com/kusumotoa/launchd-manager-releases/releases/download/v#{version}/launchd.Manager_#{version}_aarch64.dmg"
   name "launchd Manager"
